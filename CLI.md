@@ -1,6 +1,7 @@
 # CLI Version
 
-For demonstration purposes, we also developed a CLI version of the policy verifier. 
+For demonstration purposes, we also developed a CLI version of the policy verifier. We found that this speaks more to one's imagination then passing unit tests and a bunch of graphs. 
+
 
 ![acme_screenshot](https://github.com/HansvdLaan/GRRBAC-Verifier/blob/master/documentation/images/acme_example_1.PNG)
 
