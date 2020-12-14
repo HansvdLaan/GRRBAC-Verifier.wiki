@@ -7,4 +7,5 @@ We were graciously provided with an actual physical access control system's auth
 
 ![](https://i.imgur.com/on5f7HC.png)
 
+### Tip:
 Please note that although in the dataset itself no distinction is made whether the security zone represent a room or a doorside this can easily be deduced! The security zones representing rooms do not have any temporal authentication rules associated with them which protect/lock the security zone. 
