@@ -1,9 +1,11 @@
 # Anonimized Policy
 
-We were graciously provided with an actual physical access control system's authorization model, authentication model and building topology by Nedap. According to their security experts, the system is representative of physical access control systems of small-medium enterprises. For privacy and security reasons, we can not disclose the name of the company who's access control system we were provided with. Furthermore, the access control policy has been fully anonymized. For more information regarding this policy, we refer to the thesis. 
+We were graciously provided with an actual physical access control system's authorization model, authentication model and building topology by Nedap. We used this system to benchmark our prototype. According to their security experts, it is representative of physical access control systems of small-medium enterprises. 
+
+The anonymized policy can be found in TODO. For privacy and security reasons, we can not disclose the name of the company who's access control system we were provided with. 
 
 ### Overview:
-The authorization model has 237 (unique) users, 164 roles (of which 141 created in a translation step), 93 demarcations (i.e. groups of permissions, of which 52 created in a translation step) and 160 permissions. The translated building topology consists of 420 security zones of which 260 representing rooms and 160 representing access-controlled door sides.
+The authorization model has 237 (unique) users, 164 roles (of which 141 created in the translation), 93 demarcations (i.e. groups of permissions, of which 52 created the translation) and 160 permissions. The translated building topology consists of 420 security zones of which 260 representing rooms and 160 representing access-controlled door sides.  For more information regarding this policy, we refer to the thesis. 
 
 <img src="https://i.imgur.com/2TtHqtY.png" width="80%" height="80%">
 
