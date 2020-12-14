@@ -1,4 +1,6 @@
-To demonstrate our prototype, we have created a small tutorial. 
+To demonstrate our prototype, we have created a small tutorial. The goal of the tutorial is to get a feeling how the CLI of prototype verification engine works. 
+
+
 
 ```java -jar .\PolicyVerifierCLI.jar .\com.vanderhighway.grrbac.examples\examples\acme.grrbac -pall```
 
