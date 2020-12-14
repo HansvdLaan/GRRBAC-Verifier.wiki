@@ -3,9 +3,11 @@
 We were graciously provided with an actual physical access control system's authorization model, authentication model and building topology by Nedap. According to their security experts, the system is representative of physical access control systems of small-medium enterprises. For privacy and security reasons, we can not disclose the name of the company who's access control system we were provided with. Furthermore, the access control policy has been fully anonymized. For more information regarding this policy, we refer to the thesis. 
 
 ### Overview:
+The authorization model has 237 (unique) users, 164 roles (of which 141 created in a translation step), 93 demarcations (i.e. groups of permissions, of which 52 created in a translation step) and 160 permissions. The translated building topology consists of 420 security zones of which 260 representing rooms and 160 representing access-controlled door sides.
+
 <img src="https://i.imgur.com/2TtHqtY.png" width="80%" height="80%">
 
 ![](https://i.imgur.com/on5f7HC.png)
 
 ### Tip:
-Please note that although in the dataset itself no distinction is made whether the security zone represent a room or a doorside this can easily be deduced! The security zones representing rooms do not have any temporal authentication rules associated with them which protect/lock the security zone. 
+Please note that although in the dataset itself no distinction is made whether the security zone represent a room or a doorside this can easily be deduced! The security zones representing rooms do not have any temporal authentication rules associated with them which protect/lock the security zone. If you would like to use this dataset for your own research but some crucial information is missing, do not hesitate to contact me. We might be able to arrange something. 
