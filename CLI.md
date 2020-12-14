@@ -1,5 +1,3 @@
-# CLI Version
-
 ![acme_screenshot](https://github.com/HansvdLaan/GRRBAC-Verifier/blob/master/documentation/images/acme_example_1.PNG)
 
 For demonstration purposes, we also developed a CLI version of the policy verifier.
