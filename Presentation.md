@@ -1,1 +1,1 @@
-TODO: add presentation after master thesis presentation
+TODO: add presentation files and recording of the final presentation
