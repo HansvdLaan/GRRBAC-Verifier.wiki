@@ -49,4 +49,6 @@ Simpele: Binding of Duty Users / .grrbac.
 Hier gaat ineens heel veel mis!
 ```deassign DP -dem=Green -permission=Kitchen```
 
+### Lock & Unlock the front door
+
 
