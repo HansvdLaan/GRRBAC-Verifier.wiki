@@ -1,4 +1,4 @@
-
+To demonstrate our prototype, we have created a small tutorial. 
 
 ```java -jar .\PolicyVerifierCLI.jar .\com.vanderhighway.grrbac.examples\examples\acme.grrbac -pall```
 
