@@ -1,7 +1,6 @@
 To demonstrate our prototype, we have created a small tutorial. The goal of the tutorial is to get a feeling how the CLI of prototype verification engine works. 
 
-
-
+### First Steps
 ```java -jar .\PolicyVerifierCLI.jar .\com.vanderhighway.grrbac.examples\examples\acme.grrbac -pall```
 
 ```
@@ -14,6 +13,7 @@ show smells
 show violations
 ````
 
+### Organize an Open Day
 ```
 add user -name=Kevin
 add role -name=Visitor
@@ -37,7 +37,7 @@ Huh, dat is apart. Valt open dag niet altijd op working hours?
 
 ```show scenarios -example```
 
-
+### Check Authorization Constraints
 Heel veel constraints die je kan toevoegen.
 ```add constraint -help```
 
