@@ -1,5 +1,3 @@
-# Anonimized Policy
-
 We were graciously provided with an actual physical access control system's authorization model, authentication model and building topology by Nedap. We used this system to benchmark our prototype. According to their security experts, it is representative of physical access control systems of small-medium enterprises. 
 
 The anonymized policy can be found in TODO. For privacy and security reasons, we can not disclose the name of the company who's access control system we were provided with. 
