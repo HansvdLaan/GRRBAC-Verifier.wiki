@@ -1,19 +1,29 @@
 To demonstrate our prototype, we have created a small tutorial. The goal of the tutorial is to get a feeling how the CLI of prototype verification engine works. 
 
-### First Steps
+### Load the Policy
+To start, load the acme example into the Policy Verifier CLI.
 ```java -jar .\PolicyVerifierCLI.jar .\com.vanderhighway.grrbac.examples\examples\acme.grrbac -pall```
 
+TODO: add image
+
+To explore the policy, there are various `show` commands. You can try out the following
 ```
-show basic
-show temporalgrantrules
-show securityzones
-show access
-show scenarios -example
-show smells 
-show violations
+show basic #Shows TODO
+show temporalgrantrules #Shows TODO
+show securityzones #Shows TODO
+show access #Shows TODO
+show scenarios -example #Shows TODO
+show smells #Shows TODO
+show violations #Shows TODO
 ````
 
-### Organize an Open Day
+More information about any command can be obtained by appending `help`.
+```
+show help 
+````
+
+
+### Scenario 1: Organize an Open Day
 ```
 add user -name=Kevin
 add role -name=Visitor
