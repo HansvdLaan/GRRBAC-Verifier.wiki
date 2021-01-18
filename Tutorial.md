@@ -15,7 +15,7 @@ show basic # Shows the set of Users, Roles, Demarcations, Permissions and UR, RS
 show access # Shows USO
 ```
 
-The show command can be used to get information about any part of the policy.
+The show command can also be used to inspect other parts of the security policy.
 ```
 show temporalgrantrules # Shows the set of temporal grant rules
 show securityzones # Shows information about the security zones
@@ -32,7 +32,7 @@ show help
 ````
 
 ### Scenario 1: Organize an Open Day
-ACME wants to organize an open day. Kevin, one of the employees friends, would like to visit. 
+ACME wants to organize an open day. Kevin, a good friend of one of the employees, would like to visit. 
 Let's facilitate that! 
 
 To start, add a new user called Kevin and create a new role called Visitor. 
@@ -50,23 +50,23 @@ assign UR -user=Kevin -role=Visitor
 ```
 And like that, the smell disappears. 
 
-Now onto the next part. We need to define when the open day takes place. 
+Now onto the next part. We need to define when the open day takes place. This can be done as follows:
 
 ```
 add temporalcontext -name=OpenDay
 add temporalcontextinstance -context=OpenDay -day=12_October_2020 -start=8:00 -end=17:00
 ```
 
-When we add the new temporal context, X new scenarios are found. The OpenDay context overlaps with the WorkingHours, LunchBreaks and Always contexts.
+When we add the new temporal context, X new scenarios appear The OpenDay context overlaps with the WorkingHours, LunchBreaks and Always contexts.
 
-Lastly, we should grant the visitor access to the lobby and the open office during the open day. 
+We're almost done. The only thing left is to grant the Visitor role access to the Lobby and the Open Office during the open day. 
 Let's add a temporal grant rule which does this. 
 
 ```
 add temporalgrantrule -command=grant -context=OpenDay -name=TGR-OpenDay -role=Visitor -dem=Orange -priority=3
 ```
 
-Let's check if everything is correct:
+To be sure, let's check if everything is correct:
 
 ```
 show access -user=Kevin
@@ -94,6 +94,8 @@ When we change the policy, the verifier will incrementally check the constraints
 
 ```deassign DP -dem=Green -permission=Kitchen```
 
+# Closing remarks
 
+And that's it, you now know the most important features of the prototype. Now that you're done, don't hesitate to play around with it a bit. You can try adding more entities, more constraints or load the benchmark policy. 
 
 
