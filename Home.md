@@ -5,3 +5,7 @@ The GRRBAC-Verifier is a prototype incremental verification engine created to su
 This repository contains:
 * the prototype incremental verification engine, including a CLI version for demonstration purposes,
 * an anonymized access control policy and the test cases we used for the evaluation of the prototype.
+
+
+If this projects spraks your interest, don't hesitate to send me a message :)
+
