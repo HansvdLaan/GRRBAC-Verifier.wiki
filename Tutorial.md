@@ -6,9 +6,16 @@ To start, load the acme example into the Policy Verifier CLI.
 
 TODO: add image
 
-To explore the policy, there are various `show` commands. You can try out the following
+This example contains the access control system of the fictitious ACME company. It's a simple system: there a just 2 users, 2 roles and a few demarcations and security zones. 
+
+To explore the policy, there are various `show` commands. To get a basic overview, use the following command:
+
 ```
 show basic #Shows TODO
+```
+
+To get more in-depth information about any part of the policy, specific commands can be used. 
+```
 show temporalgrantrules #Shows TODO
 show securityzones #Shows TODO
 show access #Shows TODO
@@ -24,6 +31,10 @@ show help
 
 
 ### Scenario 1: Organize an Open Day
+ACME wants to organize an open day. Kevin, one of the employees friends, would like to visit. 
+Let's facilitate that! 
+
+To start, add a new user called Kevin and create a new Visitor role. 
 ```
 add user -name=Kevin
 add role -name=Visitor
