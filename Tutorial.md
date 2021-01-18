@@ -5,7 +5,8 @@ To start, load the acme example into the Policy Verifier CLI.
 
 ```java -jar .\PolicyVerifierCLI.jar .\com.vanderhighway.grrbac.examples\examples\acme.grrbac -pall```
 
-TODO: add image
+<img src="https://imgur.com/typ4oBs.png" width="80%" height="80%">
+
 
 This example contains the access control system of the fictitious ACME company. It's a simple system: there a just 2 users, 2 roles and a few demarcations and security zones. The policy can be explored with the `show` command. To get a basic overview, use the following commands:
 
