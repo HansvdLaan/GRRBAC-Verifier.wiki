@@ -8,7 +8,7 @@ To start, load the acme example into the Policy Verifier CLI.
 <img src="https://imgur.com/typ4oBs.png" width="80%" height="80%">
 
 
-This example contains the access control system of the fictitious ACME company. It's a simple system: there a just 2 users, 2 roles and a few demarcations and security zones. The policy can be explored with the `show` command. To get a basic overview, use the following commands:
+This example contains the access control system of the fictitious ACME company. It's a simple system: there a just 2 users, 2 roles and a few demarcations and security zones. The policy can be explored with the `show` command. To get a basic overview, the following commands can be used:
 
 ```
 show basic # Shows the set of Users, Roles, Demarcations, Permissions and UR, RSD and DP.
