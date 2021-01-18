@@ -1,4 +1,4 @@
-To demonstrate our prototype, we have created a small tutorial. The goal of the tutorial is to get a feeling how the CLI of prototype verification engine works. We expect that the reader has read our thesis before following this tutorial: we will not explain the GR-RBAC formalism here.  
+To demonstrate our prototype, we have created a small tutorial. The goal of the tutorial is to get a feeling how the CLI of prototype verification engine works. We expect that the reader has read our thesis before following this tutorial. We will not explain the GR-RBAC formalism.  
 
 ### Load the Policy
 To start, load the acme example into the Policy Verifier CLI.
